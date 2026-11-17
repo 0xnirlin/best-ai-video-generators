@@ -17,6 +17,34 @@
 | 7 | [Fliki](https://fliki.ai) | Voice-heavy videos | Free plan $0, 3 credits a month | Free exports carry a watermark |
 | 8 | [HeyGen](https://www.heygen.com) | An AI presenter on screen | Free $0 (3 videos a month); Creator $29 a month | Avatar first, so not truly faceless |
 
+## Best AI video generators for long YouTube videos (10 to 60 minutes)
+
+The longest single video each tool lists, read on each tool's own page on 6 November 2026. Check the page before you pay: these limits change.
+
+| Tool | Longest single video | Plan from | Good to know |
+|---|---|---|---|
+| [Ziztu AI YouTube Video Maker](https://getziztu.com/ai-youtube-video-maker?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators) | 60 minutes | $20 a month | Script shown chapter by chapter before the film is made; one look for the whole film |
+| [Fliki](https://fliki.ai) | 40 minutes (Premium) | Plan prices not shown on the page | Built around voices |
+| [Crreo](https://crreo.ai) | 30 minutes (Ultra, $120 a month) | $15 a month (10 minutes, 720p) | Length rises with the plan |
+| [Pictory](https://pictory.ai) | 30 minutes per video | $29 a month | Script, blog post or URL to video with stock footage |
+| [HeyGen](https://www.heygen.com) | 30 minutes (Creator) | $29 a month | A presenter on screen, so not truly faceless |
+| [faceless.so](https://faceless.so) | 10 minutes shown | $29 a month | Posts to seven platforms on a schedule |
+| [Invideo AI](https://invideo.io) | Not stated on the page | $9 a month | Edit by describing the change |
+
+The full comparison with every source: [AI YouTube video maker: 8 best tools for long videos](https://getziztu.com/blog/best-ai-youtube-video-makers?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators).
+
+## InVideo AI alternatives for long faceless YouTube videos
+
+Invideo AI does not state a longest video on its page, so if length is the reason you are looking, pick by the stated cap:
+
+- **A 10 to 60 minute narrated film from an idea or your own script:** [Ziztu AI YouTube Video Maker](https://getziztu.com/ai-youtube-video-maker?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators). You read and change the script before any picture or voice is made.
+- **A script or blog post turned into a stock footage video, up to 30 minutes:** Pictory.
+- **A voice-first video up to 40 minutes:** Fliki, on Premium.
+- **Your own script up to 30 minutes with saved characters:** Crreo, on Ultra.
+- **A presenter on screen:** HeyGen.
+
+More detail, with prices: [InVideo alternatives](https://getziztu.com/alternatives/invideo?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators).
+
 ## How to choose
 
 - **Daily Shorts:** a reel maker. Reel Factory if you want ready styles, word captions and music in one run; faceless.video or faceless.so if scheduled posting matters most.
