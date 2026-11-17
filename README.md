@@ -47,6 +47,10 @@ Comparing prices first? See [What AI video costs per second in 2026](ai-video-pr
 
 59 short guides on writing YouTube scripts, choosing a niche, YouTube Shorts, the monetization rules, making faceless videos and growing a channel, each with a link to the full article: [youtube-creator-guides](./youtube-creator-guides/README.md).
 
+- **Data:** [8,430 real search phrases about making YouTube videos](https://github.com/0xnirlin/youtube-creator-search-phrases) (CC BY 4.0), with [the study](https://getziztu.com/blog/what-youtube-creators-search-for?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators).
+- **Script tools compared:** [Best AI YouTube script generators: 7 tools compared](https://getziztu.com/blog/best-ai-youtube-script-generators?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators).
+- **More resources:** [Awesome Faceless YouTube](https://github.com/0xnirlin/awesome-faceless-youtube), a list of official rules, tools and guides.
+
 ## What YouTube says (read 25 October 2026)
 
 - **Monetization:** YouTube's [channel monetization policies](https://support.google.com/youtube/answer/1311392) cover inauthentic content, meaning mass-produced or repetitive videos. The same page says you may use AI to visualize a unique character and narrative you invented. Give every video your own angle and checked facts.
