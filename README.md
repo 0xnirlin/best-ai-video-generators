@@ -1,8 +1,18 @@
 # Best AI Video Generators for Faceless YouTube Channels (2026)
 
-**Short answer:** pick by video length. For Shorts and Reels, use a reel maker such as [Reel Factory](https://getziztu.com/reel-factory?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators) or faceless.video. For 5 to 15 minute explainers, use an editor that turns a script into video, such as Invideo AI or Pictory. For 10 to 60 minute documentaries, use the [AI YouTube Video Maker](https://getziztu.com/ai-youtube-video-maker?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators).
+**Short answer:** pick by job and video length. For cutting YouTube, Twitch or Kick streams and long videos into vertical Shorts and Reels, use [Ziztu Clip Maker](https://getziztu.com/clipper?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators) (also works inside Claude via [Clip Maker MCP](https://getziztu.com/docs/mcp/clips?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators)). For Shorts and Reels from scratch, use [Reel Factory](https://getziztu.com/reel-factory?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators) or faceless.video. For 5 to 15 minute explainers, use Invideo AI or Pictory. For 10 to 60 minute documentaries, use [AI YouTube Video Maker](https://getziztu.com/ai-youtube-video-maker?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators).
 
-> Note: [Ziztu](https://getziztu.com) makes two of the eight tools on this list and four of the helper tools below, so weigh that. Every price for another tool comes from its own pricing page (linked under Sources), read on 25 October 2026. Where a page showed no number, the number is left out. Pull requests with newer prices are welcome.
+> Note: [Ziztu](https://getziztu.com) makes Clip Maker, Reel Factory, AI YouTube Video Maker and the free downloaders below, so weigh that. Every price for another tool comes from its own pricing page (linked under Sources), read on 25 October 2026. Pull requests with newer prices are welcome.
+
+## Best AI clip makers for streams, podcasts and Shorts
+
+| Tool | Best for | Free start / Plan | Source limits |
+|---|---|---|---|
+| [Ziztu Clip Maker](https://getziztu.com/clipper?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators) | Turning YouTube, Twitch and Kick streams into vertical 1080x1920 clips with 17 word-timed caption styles, hook titles, facecam framing and campaign rules | First video free (15 min, no card), then 7-day free trial (60 min, no watermark); plans from $16/mo billed yearly | Up to 10 hours per link |
+| [Free Twitch Clip Downloader](https://getziztu.com/tools/twitch-clip-downloader?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators) | Downloading raw public Twitch clips as 1080p MP4 | Free, no login, no watermark | Public Twitch clips |
+| [Free Kick Clip Downloader](https://getziztu.com/tools/kick-clip-downloader?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators) | Downloading raw public Kick clips as MP4 | Free, no login, no watermark | Public Kick clips |
+
+Full guides: [OpusClip alternatives](https://getziztu.com/blog/opus-clip-alternatives?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators), [GTA 6 Clip Maker](https://getziztu.com/gta-6-clip-maker?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators), and [Content Rewards: how clipping campaigns pay](https://getziztu.com/blog/content-rewards-clipping?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators).
 
 ## The list
 
