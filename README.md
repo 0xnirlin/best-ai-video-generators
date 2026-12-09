@@ -26,6 +26,7 @@ Full guides: [OpusClip alternatives](https://getziztu.com/blog/opus-clip-alterna
 | 6 | [Pictory](https://pictory.ai) | Script or URL to video with stock footage | Starter $29 a month, 14 day free trial | 30 minutes of video a month on Starter |
 | 7 | [Fliki](https://fliki.ai) | Voice-heavy videos | Free plan $0, 3 credits a month | Free exports carry a watermark |
 | 8 | [HeyGen](https://www.heygen.com) | An AI presenter on screen | Free $0 (3 videos a month); Creator $29 a month | Avatar first, so not truly faceless |
+| 9 | [ReelsMakerAI](https://reelsmakerai.com) | Shorts and Reels from a topic, script or link, with an editable timeline and series auto-posted to YouTube and Instagram | First video free (no card); Starter $19 a month | Free video is 30 seconds, 720p, with a watermark |
 
 ## Best AI video generators for long YouTube videos (10 to 60 minutes)
 
@@ -103,6 +104,7 @@ Comparing prices first? See [What AI video costs per second in 2026](ai-video-pr
 - [faceless.so pricing](https://faceless.so/pricing)
 - [Fliki pricing](https://fliki.ai/pricing)
 - [HeyGen pricing](https://www.heygen.com/pricing)
+- [ReelsMakerAI pricing](https://reelsmakerai.com/pricing) (read 10 December 2026)
 - [Ziztu pricing](https://getziztu.com/pricing)
 
 The full write-up, with notes on each tool: [Best AI video generators for faceless YouTube channels](https://getziztu.com/blog/best-ai-video-generators-for-faceless-youtube-channels?utm_source=github&utm_medium=list&utm_campaign=best_ai_video_generators).
